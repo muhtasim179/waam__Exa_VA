@@ -1,0 +1,30 @@
+reading /home/fahim350/exaca-validation/03-ambench/nist/ebsd/shared EBSD data/High resolution Map Data 3.ctf ...
+  1218 x 890 points, step 0.14 um, 40.5% indexed
+
+MELT POOL (from NIST's boundary on the EBSD map)
+  width at the plate surface    136.3 um   (edges at x = 7.6 and 144.0 um)
+  depth below the plate surface   35.5 um   (deepest at x = 80.9 um)
+  bead height above the plate      4.4 um
+
+segmenting grains (5 deg) ...
+
+SUBSTRATE (more than 3 um below the pool)
+  mean linear intercept, every boundary > 5 deg      4.6 um
+  mean linear intercept, twin boundaries ignored    13.5 um   (ASTM E112 convention)
+  NIST material certificate: ASTM grain size 8 = mean intercept 22.5 um
+  ExaCA MeanBaseplateGrainSize giving the same intercept: 6.7 um (twins as grains) / 19.6 um (twins ignored)
+
+MELT POOL GRAINS (measured)
+  pool area in the section (um2)                      3540
+  grains counted                                        40
+  grains per 1000 um2 of pool                        11.30
+  mean grain area (um2)                               77.3
+  median aspect ratio                                 2.94
+  median tilt of long axis from vertical (deg)        36.2
+  equiaxed area fraction (aspect < 2)                0.210
+  area in grains rooted below, same section          0.485
+  MRD peak                                            1.42
+  MRD peak angle (deg)                                22.0
+
+saved ebsd_caseB.json
+plot written: ebsd_caseB.png

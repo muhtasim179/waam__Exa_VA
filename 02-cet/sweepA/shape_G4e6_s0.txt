@@ -1,0 +1,5 @@
+window z 150-285, 96 x 96 cells in x-y
+grains 1657  (nucleated 1605)
+nucleated volume fraction 0.762992
+equiaxed volume fraction 0.120599   (aspect ratio < 2.0)
+columnar nucleated volume fraction 0.642403   (nucleated grains that grew as columns)

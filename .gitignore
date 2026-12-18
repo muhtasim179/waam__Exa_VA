@@ -1,0 +1,21 @@
+# Large simulation outputs: regenerate them with the kit scripts
+*.catemp
+*.vtk
+*.vtk.series
+*.h5
+
+# Third-party data and papers: not ours to redistribute, and large
+03-ambench/nist/
+**/ExaCA-Data/
+*.ctf
+*.cpr
+*.mat
+*.zip
+*.pdf
+
+# Python and editor clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.swp
+.DS_Store

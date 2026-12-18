@@ -1,0 +1,12 @@
+{
+   "SimulationType": "FromFile",
+   "MaterialFileName": "Al5Mg.json",
+   "GrainOrientationFile": "GrainOrientationVectors.csv",
+   "RandomSeed": 0,
+   "Domain": {"CellSize": 25, "TimeStep": 1, "NumberOfLayers": 1, "LayerOffset": 0},
+   "Nucleation": {"Density": 0.0156, "MeanUndercooling": 5, "StDev": 0.5},
+   "TemperatureData": {"LayerwiseTempRead": false, "TemperatureFiles": ["slab_25um.catemp"]},
+   "Substrate": {"MeanBaseplateGrainSize": 25, "BaseplateTopZ": 0.0},
+   "Printing": {"PathToOutput": "./", "OutputFile": "dt1us", "PrintBinary": false, "PrintExaConstitSize": 0,
+                "Interlayer": {"Fields": ["GrainID", "LayerID", "GrainMisorientation"]}}
+}

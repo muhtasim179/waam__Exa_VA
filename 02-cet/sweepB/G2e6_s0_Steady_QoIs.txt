@@ -1,0 +1,11 @@
+Stats for volume 
+The representative volume specified is bounded by X = [0.000002,0.000097], Y = [0.000002,0.000097], and Z = [0.000150,0.000285] m
+The representative volume specified is bounded by cells spanning X = [2,97], Y = [2,97], and Z = [150,285]
+-- The representative region consists of 1253376 cells
+-- The number of cells in the region that did not undergo melting is 0
+-- Considering only the portion of the region to undergo melting/solidification, the volume fraction of the region consisting of nucleated grains is 0.600595
+-- The volume fraction of the region consisting of nucleated grains is 0.600595
+-- Average misorientation (weighted by size) for grains relative to the X direction (in degrees): 24.481285
+-- Average misorientation (weighted by size) for grains relative to the Y direction (in degrees): 25.179153
+-- Average misorientation (weighted by size) for grains relative to the Z direction (in degrees): 15.084300
+-- There are 289 grains in this volume , and the mean grain volume is 4336.941406 cubic microns

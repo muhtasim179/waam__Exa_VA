@@ -1,0 +1,13 @@
+{
+   "SimulationType": "FromFile",
+   "MaterialFileName": "Inconel625.json",
+   "GrainOrientationFile": "GrainOrientationVectors.csv",
+   "RandomSeed": 0,
+   "Domain": {"CellSize": 2.5, "TimeStep": 0.03247, "NumberOfLayers": 1, "LayerOffset": 0},
+   "Nucleation": {"Density": 50, "MeanUndercooling": 1, "StDev": 0.5},
+   "TemperatureData": {"LayerwiseTempRead": false, "TemperatureFiles": ["caseA_repo.catemp"],
+                       "YRegion": [-8.750000e-05, 8.750000e-05]},
+   "Substrate": {"MeanBaseplateGrainSize": 20, "BaseplateTopZ": 0.0, "BaseplateBottomZ": -5.750000e-05},
+   "Printing": {"PathToOutput": "./", "OutputFile": "caseA_repo", "PrintBinary": false, "PrintExaConstitSize": 0,
+                "Interlayer": {"Fields": ["GrainID", "LayerID", "GrainMisorientation"]}}
+}

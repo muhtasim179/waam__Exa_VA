@@ -1,0 +1,13 @@
+{
+   "SimulationType": "Directional",
+   "MaterialFileName": "Inconel625.json",
+   "GrainOrientationFile": "GrainOrientationVectors.csv",
+   "RandomSeed": 0,
+   "Domain": {"CellSize": 1, "TimeStep": 0.1, "Nx": 100, "Ny": 100, "Nz": 300},
+   "Nucleation": {"Density": 1000, "MeanUndercooling": 5, "StDev": 0.5},
+   "TemperatureData": {"G": 2e6, "R": 400000},
+   "Substrate": {"SurfaceSiteFraction": 0.08},
+   "Printing": {"PathToOutput": "./", "OutputFile": "G2e6_s0", "PrintBinary": false,
+                "PrintExaConstitSize": 0,
+                "Interlayer": {"Fields": ["GrainID", "LayerID", "GrainMisorientation"]}}
+}

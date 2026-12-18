@@ -1,0 +1,19 @@
+Performing analysis of TestProblemDirS.vtk , using the log file TestProblemDirS.json and the options specified in AnalyzeDirS_cross.json
+Parsed log file
+Data field GrainID read
+Data field LayerID read
+Parsed ExaCA grain structure
+Opened "/home/fahim350/exaca-install/share/ExaCA/GrainOrientationEulerAnglesBungeZXZ.csv"
+Opened "/home/fahim350/exaca-install/share/ExaCA/GrainOrientationRGB_IPF-Z.csv"
+Reading /home/fahim350/exaca-install/share/ExaCA/GrainOrientationEulerAnglesBungeZXZ.csv and /home/fahim350/exaca-install/share/ExaCA/GrainOrientationRGB_IPF-Z.csv
+Done with orientation initialization 
+Parsed orientation files
+There are 2 regions to analyze
+Parsing data for region XYCross
+Read analysis options
+Loaded analysis options for region XYCross
+Finished analysis for region XYCross
+Parsing data for region XZCross
+Read analysis options
+Loaded analysis options for region XZCross
+Finished analysis for region XZCross

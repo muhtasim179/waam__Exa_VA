@@ -1,0 +1,51 @@
+{
+   "ExaCAVersion": "2.2.0-dev", 
+   "ExaCACommitHash": "143c9b697f4a3649d49cca5d6d61110a36696699", 
+   "KokkosVersion": "5.2.99", 
+   "InputFile": "Inp_G1.6e7_s0.json", 
+   "TimeStepOfOutput": 49000,
+   "SimulationType": "Directional",
+   "MaterialFileName": "/home/fahim350/exaca-install/share/ExaCA/Inconel625.json",
+   "PhaseName": "default",
+   "GrainOrientationFile": "/home/fahim350/exaca-install/share/ExaCA/GrainOrientationVectors.csv",
+   "Domain": {
+      "Nx": 100,
+      "Ny": 100,
+      "Nz": 300,
+      "CellSize": 1e-06,
+      "TimeStep": 3.125e-08,
+      "XBounds": [0,9.9e-05],
+      "YBounds": [0,9.9e-05],
+      "ZBounds": [0,0.000299]
+   },
+   "Nucleation": {
+      "Density": 1e+15,
+      "MeanUndercooling": 5,
+      "StDevUndercooling": 0.5,
+      "VolFractionNucleated": 0.132072
+   },
+   "TemperatureData": {
+      "G": 1.6e+07,
+      "R": 3.2e+06
+   },
+   "Substrate": {
+       "SurfaceSiteFraction": 0.08
+   },
+   "NumberMPIRanks": 1,
+   "Decomposition": {
+       "SubdomainYSize": [100],
+       "SubdomainYOffset": [0]
+   },
+   "Timing": {
+       "Runtime": 86.4046,
+       "InitRunOutputBreakdown": [1.00288,83.9691,1.43267],
+       "MaxMinInitTime": [1.00288,1.00288],
+       "MaxMinNucleationTime": [0.294626,0.294626],
+       "MaxMinMeltingActivationTime": [0,0],
+       "MaxMinSteeringVectorCreationTime": [41.8701,41.8701],
+       "MaxMinCellCaptureTime": [41.6099,41.6099],
+       "MaxMinGhostExchangeTime": [0,0],
+       "MaxMinOutputTime": [1.43267,1.43267]
+   }
+
+}

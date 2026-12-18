@@ -1,0 +1,16 @@
+section            quantity              yours  reference     diff
+------------------------------------------------------------------
+XY cross-section   cells               39601.0    40000.0    -1.0%
+XY cross-section   grains                 35.0       30.0    16.7%
+XY cross-section   mean area            1131.5     1333.3   -15.1%
+XY cross-section   largest grain        3152.0     2981.0     5.7%
+                   counting noise                         ~   18%
+XZ cross-section   cells               39601.0    40000.0    -1.0%
+XZ cross-section   grains                199.0      186.0     7.0%
+XZ cross-section   mean area             199.0      215.1    -7.5%
+XZ cross-section   largest grain        3396.0     3711.0    -8.5%
+                   counting noise                         ~    7%
+------------------------------------------------------------------
+PASS rule: grain count and mean area within ~1.5x the counting noise (the reference files are from an older ExaCA, so individual grains differ).
+Largest difference in grain count / mean area: 16.7%
+VERDICT: PASS

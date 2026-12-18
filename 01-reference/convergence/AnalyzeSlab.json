@@ -1,0 +1,7 @@
+{
+  "Regions": {
+    "MeltedVolume": {"units": "cells", "xBounds": [4, 75], "yBounds": [4, 75],
+                     "zBounds": [22, 77], "printExaConstit": false,
+                     "printAvgStats": ["GrainTypeFractions", "Misorientation", "Size"]}
+  }
+}

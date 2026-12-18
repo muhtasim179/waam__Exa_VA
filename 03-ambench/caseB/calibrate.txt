@@ -1,0 +1,14 @@
+  trying beam radius   75.5 um -> absorptivity 0.302, depth 28.0 um
+  trying beam radius   38.2 um -> absorptivity 0.549, depth 55.0 um
+  trying beam radius   56.9 um -> absorptivity 0.397, depth 41.0 um
+  trying beam radius   66.2 um -> absorptivity 0.333, depth 34.0 um
+  trying beam radius   61.5 um -> absorptivity 0.360, depth 37.0 um
+  trying beam radius   63.9 um -> absorptivity 0.345, depth 35.0 um
+  trying beam radius   62.7 um -> absorptivity 0.352, depth 36.0 um
+model eagar-tsai, P = 179.2 W, V = 0.8 m/s, absorptivity 0.3521, beam radius 62.7 um, alpha 4.947e-06 m2/s, liquidus 1623.0 K
+  melt pool width      124.0 um
+  melt pool depth       36.0 um
+  melt pool length     263.8 um   (surface centre line)
+  cooling rate at liquidus, centre line tail   4.332e+06 K/s
+  width error +0.8%, depth error +0.0%
+CALIBRATED absorptivity 0.35214 beam_radius_um 62.695

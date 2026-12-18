@@ -1,0 +1,63 @@
+### Generating the 25 um temperature file
+INPUT  /home/fahim350/exaca-runs/exaca_E1_slab_x14-16mm.csv
+  events            203  in 63 cells
+
+OUTPUT at 25 um
+  domain            80 x 80 x 120 = 768,000 cells
+  Writing data: 100.0% complete | ETA: 0.0s
+wrote slab_25um.catemp: 1,624,000 records
+
+###############################################################
+### TimeStep = 2 us
+###############################################################
+The time step is 2e-06 seconds
+Domain size: 80 by 80 by 120
+ Layer 0 time step where all cells are cooled below solidus for the final time is 813566 (or 1.62713 seconds)
+Time for final layer was 869.594 s
+The fraction of the solidified material consisting of nucleated grains is 0.270337
+--- analysis
+-- The number of cells in the region that did not undergo melting is 0
+-- Considering only the portion of the region to undergo melting/solidification, the volume fraction of the region consisting of nucleated grains is 0.375400
+-- The volume fraction of the region consisting of nucleated grains is 0.375400
+-- Average misorientation (weighted by size) for grains relative to the X direction (in degrees): 22.185009
+-- Average misorientation (weighted by size) for grains relative to the Y direction (in degrees): 22.649115
+-- Average misorientation (weighted by size) for grains relative to the Z direction (in degrees): 20.987652
+-- There are 4671 grains in this volume , and the mean grain volume is 971098.250000 cubic microns
+
+###############################################################
+### TimeStep = 1 us
+###############################################################
+The time step is 1e-06 seconds
+Domain size: 80 by 80 by 120
+ Layer 0 time step where all cells are cooled below solidus for the final time is 1.62713e+06 (or 1.62713 seconds)
+Time for final layer was 1684.51 s
+The fraction of the solidified material consisting of nucleated grains is 0.256149
+--- analysis
+-- The number of cells in the region that did not undergo melting is 0
+-- Considering only the portion of the region to undergo melting/solidification, the volume fraction of the region consisting of nucleated grains is 0.354962
+-- The volume fraction of the region consisting of nucleated grains is 0.354962
+-- Average misorientation (weighted by size) for grains relative to the X direction (in degrees): 22.025854
+-- Average misorientation (weighted by size) for grains relative to the Y direction (in degrees): 22.359198
+-- Average misorientation (weighted by size) for grains relative to the Z direction (in degrees): 20.441904
+-- There are 4672 grains in this volume , and the mean grain volume is 970890.437500 cubic microns
+
+###############################################################
+### CONVERGENCE COMPARISON
+###############################################################
+quantity                       dt=2us         dt=1us     change
+----------------------------------------------------------------
+grains                           4671           4672       0.0%
+mean volume um3             9.711e+05      9.709e+05      -0.0%
+nucleated frac                 0.3754          0.355      -5.4%
+misor. to Z deg                 20.99          20.44      -2.6%
+slice cells                      9401           9401       0.0%
+slice grains                     2668           2669       0.0%
+slice mean area                 3.524          3.522      -0.0%
+slice median area                   1              1       0.0%
+CA time s                       869.6           1685      93.7%
+----------------------------------------------------------------
+Largest change in a physical quantity: 5.4%  (nucleated frac)
+
+  < 5%   -> converged. Quote the baseline time step and this table.
+  5-15%  -> marginal. Halve again and see whether it settles.
+  > 15%  -> not converged. Use the smaller step for production runs.

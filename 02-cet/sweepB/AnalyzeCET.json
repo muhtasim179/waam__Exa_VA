@@ -1,0 +1,7 @@
+{
+  "Regions": {
+    "Steady": {"units": "cells", "xBounds": [2, 97], "yBounds": [2, 97],
+               "zBounds": [150, 285], "printExaConstit": false,
+               "printAvgStats": ["GrainTypeFractions", "Misorientation", "Size"]}
+  }
+}

@@ -1,0 +1,11 @@
+material: /home/fahim350/exaca-install/share/ExaCA/Inconel625.json
+run                     V=R/G (m/s)  IRF dT (K)  ExaCA dT (K)     diff    window (um)
+--------------------------------------------------------------------------------------
+kin_V0.06                      0.06       15.62         15.89     1.7%    200-359   
+kin_V0.2                        0.2       34.75         35.11     1.0%    200-359   
+kin_V0.6                        0.6       67.63         67.57    -0.1%    200-359   
+--------------------------------------------------------------------------------------
+ExaCA dT = median, over the steady window, of the lowest undercooling reached by any cell in each Z plane (the leading dendrite tip).
+Expected: equal to the IRF value, or a few % above it -- a tip whose <100> axis is tilted by theta must grow at V/cos(theta).
+PASS rule: every run within -5% .. +10% of the IRF value.
+VERDICT: PASS

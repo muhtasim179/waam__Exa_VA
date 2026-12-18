@@ -1,0 +1,9 @@
+{
+  "_source": "Gan et al. 2019, Integr Mater Manuf Innov 8:178-193, Table 1 (IN625; their refs [43],[44]). The analytical heat source needs constant properties: k and cp are taken at the solidus, 1563 K, where Gan's solid fits meet the liquid values (k_s(1563) = 0.0163*1563 + 4.5847 = 30.06 vs k_l = 30.08; cp_s(1563) = 0.2441*1563 + 338.39 = 719.9 vs cp_l = 709.3). Latent heat (290 kJ/kg) is not represented; absorptivity and beam radius are calibrated to NIST's measured pool, which absorbs that simplification. Solidus/liquidus 1563/1623 K match NIST's 1290 C solidus.",
+  "conductivity_W_mK": 30.06,
+  "density_kg_m3": 8440.0,
+  "specific_heat_J_kgK": 719.9,
+  "ambient_K": 295.0,
+  "liquidus_K": 1623.0,
+  "solidus_K": 1563.0
+}

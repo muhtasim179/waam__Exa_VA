@@ -1,0 +1,12 @@
+computing T on 52 x 32 cross-section points x 244 positions along the track ...
+model eagar-tsai, P = 179.2 W, V = 0.8 m/s, absorptivity 0.3521, beam radius 62.7 um, alpha 4.947e-06 m2/s, liquidus 1623.0 K
+  melt pool width      122.0 um
+  melt pool depth       36.0 um
+  melt pool length     263.8 um   (surface centre line)
+  cooling rate at liquidus, centre line tail   4.332e+06 K/s
+wrote caseB_c1.25.catemp: 862,400 records (400 x-positions x 2156 melted cells per cross-section, cell 1.25 um)
+  ExaCA domain 400 x 99 x 30 cells; last liquidus crossing at 0.956 ms
+DOMAIN_YREGION_M -7.625000e-05 7.625000e-05
+DOMAIN_ZBOTTOM_M -5.125000e-05
+SUGGESTED_TIMESTEP_US 0.01787
+  cooling rate at liquidus: min 2.17e+05, median 4.28e+06, max 5.6e+06 K/s

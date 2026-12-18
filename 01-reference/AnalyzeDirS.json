@@ -1,0 +1,16 @@
+{
+    "Regions": {
+        "XYCross": {
+            "units": "cells",
+            "zBounds": [198,198],
+            "printPoleFigureData": true,
+            "printInversePoleFigureData": true
+        },
+        "XZCross": {
+            "units": "cells",
+            "yBounds": [100,100],
+            "printPoleFigureData": false,
+            "printInversePoleFigureData": true
+        }
+    }
+}

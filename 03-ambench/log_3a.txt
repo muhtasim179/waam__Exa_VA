@@ -1,0 +1,114 @@
+### Stage 3a (NIST Case B vs EBSD) in /home/fahim350/exaca-validation/03-ambench/caseB
+--- 1. measured values from the EBSD map
+reading /home/fahim350/exaca-validation/03-ambench/nist/ebsd/shared EBSD data/High resolution Map Data 3.ctf ...
+  1218 x 890 points, step 0.14 um, 40.5% indexed
+
+MELT POOL (from NIST's boundary on the EBSD map)
+  width at the plate surface    136.3 um   (edges at x = 7.6 and 144.0 um)
+  depth below the plate surface   35.5 um   (deepest at x = 80.9 um)
+  bead height above the plate      4.4 um
+
+segmenting grains (5 deg) ...
+
+SUBSTRATE (more than 3 um below the pool)
+  mean linear intercept, every boundary > 5 deg      4.6 um
+  mean linear intercept, twin boundaries ignored    13.5 um   (ASTM E112 convention)
+  NIST material certificate: ASTM grain size 8 = mean intercept 22.5 um
+  ExaCA MeanBaseplateGrainSize giving the same intercept: 6.7 um (twins as grains) / 19.6 um (twins ignored)
+
+MELT POOL GRAINS (measured)
+  pool area in the section (um2)                      3540
+  grains counted                                        40
+  grains per 1000 um2 of pool                        11.30
+  mean grain area (um2)                               77.3
+  median aspect ratio                                 2.94
+  median tilt of long axis from vertical (deg)        36.2
+  equiaxed area fraction (aspect < 2)                0.210
+  area in grains rooted below, same section          0.485
+  MRD peak                                            1.42
+  MRD peak angle (deg)                                22.0
+
+saved ebsd_caseB.json
+plot written: ebsd_caseB.png
+  target pool: width 123 um, depth 36 um
+--- 2. calibrate the heat source (absorptivity and beam radius)
+  trying beam radius   62.7 um -> absorptivity 0.352, depth 36.0 um
+model eagar-tsai, P = 179.2 W, V = 0.8 m/s, absorptivity 0.3521, beam radius 62.7 um, alpha 4.947e-06 m2/s, liquidus 1623.0 K
+  melt pool width      124.0 um
+  melt pool depth       36.0 um
+  melt pool length     263.8 um   (surface centre line)
+  cooling rate at liquidus, centre line tail   4.332e+06 K/s
+  width error +0.8%, depth error +0.0%
+CALIBRATED absorptivity 0.35214 beam_radius_um 62.695
+--- 3. temperature history, cell 1.25 um  (caseB_c1.25)
+  wrote caseB_c1.25.catemp: 862,400 records (400 x-positions x 2156 melted cells per cross-section, cell 1.25 um)
+    ExaCA domain 400 x 99 x 30 cells; last liquidus crossing at 0.956 ms
+--- 4. ExaCA, cell 1.25 um, time step 0.01787 us
+  [caseB_c1.25] done in 121 s
+--- 5. ExaCA cross-sections vs EBSD, cell 1.25 um
+EXACA (mean, [5% .. 95%] over sections)
+  pool area in the section (um2)                      3369   [3369 .. 3369]
+  grains counted                                        36   [31 .. 42]
+  grains per 1000 um2 of pool                        10.77   [9.20 .. 12.41]
+  mean grain area (um2)                               82.6   [71.5 .. 94.9]
+  median aspect ratio                                 2.38   [2.08 .. 2.68]
+  median tilt of long axis from vertical (deg)        53.0   [47.4 .. 58.8]
+  equiaxed area fraction (aspect < 2)                0.334   [0.247 .. 0.451]
+  area in grains rooted below, same section          0.444   [0.325 .. 0.563]
+  MRD peak                                            2.64   [1.48 .. 5.13]
+  MRD peak angle (deg)                                25.2   [2.0 .. 52.0]
+  (melted area grown epitaxially from the baseplate anywhere, from the misorientation file: 0.978)
+
+TESTS (decided before looking: the measurement is one section, so it is judged
+against the scatter of single ExaCA sections, not against the ExaCA mean)
+  grain number density         EBSD    11.30 in ExaCA [9.20, 12.41]  PASS
+  mean grain area              EBSD    77.27 in ExaCA [71.55, 94.95]  PASS
+  median aspect ratio          EBSD     2.94 in ExaCA [2.08, 2.68]  FAIL
+  median tilt                  EBSD    36.23 in ExaCA [47.42, 58.82]  FAIL
+  equiaxed area fraction       EBSD     0.21 in ExaCA [0.25, 0.45]  FAIL
+  area rooted below            EBSD     0.49 in ExaCA [0.33, 0.56]  PASS
+  MRD bins inside the scatter  12/12  (need >= 80%)  PASS
+  (for information: MRD peak EBSD 1.42 at 22 deg, ExaCA sections 2.64 at 25 deg on average -- a single section's peak moves by several bins with small changes, so it is not used as a test)
+VERDICT: CHECK  (4/7 tests)
+plot written: caseB_c1.25_mrd.png
+--- 3. temperature history, cell 0.625 um  (caseB_c0.625)
+  wrote caseB_c0.625.catemp: 6,807,200 records (800 x-positions x 8509 melted cells per cross-section, cell 0.625 um)
+    ExaCA domain 800 x 199 x 59 cells; last liquidus crossing at 0.955 ms
+--- 4. ExaCA, cell 0.625 um, time step 0.01562 us
+  [caseB_c0.625] done in 870 s
+--- 5. ExaCA cross-sections vs EBSD, cell 0.625 um
+EXACA (mean, [5% .. 95%] over sections)
+  pool area in the section (um2)                      3324   [3324 .. 3324]
+  grains counted                                        34   [29 .. 38]
+  grains per 1000 um2 of pool                        10.30   [8.79 .. 11.37]
+  mean grain area (um2)                               87.5   [78.1 .. 101.9]
+  median aspect ratio                                 2.46   [2.12 .. 2.75]
+  median tilt of long axis from vertical (deg)        50.4   [42.3 .. 56.9]
+  equiaxed area fraction (aspect < 2)                0.286   [0.173 .. 0.406]
+  area in grains rooted below, same section          0.506   [0.423 .. 0.588]
+  MRD peak                                            2.47   [1.64 .. 4.02]
+  MRD peak angle (deg)                                24.8   [2.0 .. 52.0]
+  (melted area grown epitaxially from the baseplate anywhere, from the misorientation file: 0.965)
+
+TESTS (decided before looking: the measurement is one section, so it is judged
+against the scatter of single ExaCA sections, not against the ExaCA mean)
+  grain number density         EBSD    11.30 in ExaCA [8.79, 11.37]  PASS
+  mean grain area              EBSD    77.27 in ExaCA [78.14, 101.94]  FAIL
+  median aspect ratio          EBSD     2.94 in ExaCA [2.12, 2.75]  FAIL
+  median tilt                  EBSD    36.23 in ExaCA [42.32, 56.91]  FAIL
+  equiaxed area fraction       EBSD     0.21 in ExaCA [0.17, 0.41]  PASS
+  area rooted below            EBSD     0.49 in ExaCA [0.42, 0.59]  PASS
+  MRD bins inside the scatter  12/12  (need >= 80%)  PASS
+  (for information: MRD peak EBSD 1.42 at 22 deg, ExaCA sections 2.47 at 25 deg on average -- a single section's peak moves by several bins with small changes, so it is not used as a test)
+VERDICT: CHECK  (4/7 tests)
+plot written: caseB_c0.625_mrd.png
+
+=== resolution check: ExaCA mean over sections, per cell size (EBSD in the last column)
+                                                 1.25 um  0.625 um      EBSD
+grains per 1000 um2 of pool                        10.77     10.30     11.30
+mean grain area (um2)                              82.60     87.50     77.27
+median aspect ratio                                 2.38      2.46      2.94
+median tilt of long axis from vertical (deg)       53.00     50.40     36.23
+equiaxed area fraction (aspect < 2)                 0.33      0.29      0.21
+area in grains rooted below, same section           0.44      0.51      0.49
+Saved in /home/fahim350/exaca-validation/03-ambench/caseB: ebsd_caseB.png, compare_*.txt, *_mrd.png

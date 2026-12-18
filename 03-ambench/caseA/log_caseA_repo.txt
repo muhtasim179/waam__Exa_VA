@@ -1,0 +1,420 @@
+ExaCA version: 2.2.0-dev 
+ExaCA commit:  143c9b697f4a3649d49cca5d6d61110a36696699
+Kokkos version: 5.2.99
+Host Parallel Execution Space:
+  KOKKOS_ENABLE_OPENMP: yes
+
+OpenMP Runtime Configuration:
+Kokkos::OpenMP thread_pool_topology[ 1 x 12 x 1 ]
+Number of MPI ranks = 1
+Opened "/home/fahim350/exaca-install/share/ExaCA/Inconel625.json"
+Parsing material file using json input format
+Successfully parsed material input file
+Opened "/home/fahim350/exaca-install/share/ExaCA/GrainOrientationVectors.csv"
+Successfully parsed data printing options from input file
+Material simulated is /home/fahim350/exaca-install/share/ExaCA/Inconel625.json
+CA cell size is 2.5 microns
+Nucleation density is 5e+13 per m^3
+Mean nucleation undercooling is 1 K, standard deviation of distribution is 0.5K
+CA Simulation using temperature data from file(s)
+The time step is 3.247e-08 seconds
+The first temperature data file to be read is caseA_repo.catemp, and there are 1 in the series
+A total of 1 layers of solidification offset by 0 CA cells will be simulated
+Layer = 1 Z Bounds are -4.25e-05 0
+Overriding the Y bounds given by the temperature data (-7.25e-05, 7.25e-05) with those given in the input file (-8.75e-05, 8.75e-05)
+Overriding the lower Z bound given by the temperature data (-4.25e-05) with that given in the input file (-5.75e-05)
+Domain size: 200 by 71 by 24
+X Limits of domain: 5.75e-05 and 0.000555
+Y Limits of domain: -8.75e-05 and 8.75e-05
+Z Limits of domain: -5.75e-05 and 0
+================================================================
+Rank 0 spans Y = 0 through 70
+Layer 0's active domain is from Z = 6 through 23 (18) cells
+Mesh initialized: initial domain size is 18 out of 24 total cells in the Z direction
+On MPI rank 0, the Y bounds (in cells) are [0,70]
+The maximum number of melting/solidification events during layer 0 is 1
+Range of raw data for layer 0 on rank 0 is 0 to 152000
+ Layer 0 time step where all cells are cooled below solidus for the final time is 72030 (or 0.00233882 seconds)
+Layer 0 temperatures read
+Layer 0 temperature field is from Z = 6 through 23 of the global domain
+Done with temperature field initialization
+Done with orientation initialization 
+baseplate spanning domain coordinates Z = 0 through 23
+Number of grains: 666, spanning GrainID 1 through 666
+baseplate grain structure initialized, number of total grain ID values reserved: 666
+Expected number of grains in the powder layers of this simulation: 14200
+Grain struct initialized
+Done with interface initialization
+Range of Grain IDs from which layer 0 nucleation events were selected: -1 through -185
+Number of potential nucleation events in layer 0 : 112
+Nuclei initialized
+Data initialized: Time spent: 1.14866 s
+Current time step 1000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 155/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 255445
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 2000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 831/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 254769
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 3000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 2131/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 253469
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 4000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 4050/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 251550
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 5000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 6538/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 249062
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 6000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 9513/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 246087
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 7000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 12869/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 242731
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 8000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 16531/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 239069
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 9000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 20381/0
+Number of active (solid-liquid interface) cells in simulation: 16
+Number of solid cells in simulation (finished/to be remelted): 235203
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 10000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 24234/0
+Number of active (solid-liquid interface) cells in simulation: 70
+Number of solid cells in simulation (finished/to be remelted): 231296
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 11000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 27980/0
+Number of active (solid-liquid interface) cells in simulation: 201
+Number of solid cells in simulation (finished/to be remelted): 227419
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 12000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 31519/0
+Number of active (solid-liquid interface) cells in simulation: 451
+Number of solid cells in simulation (finished/to be remelted): 223630
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 13000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 34793/0
+Number of active (solid-liquid interface) cells in simulation: 823
+Number of solid cells in simulation (finished/to be remelted): 219984
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 14000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 37663/3
+Number of active (solid-liquid interface) cells in simulation: 1307
+Number of solid cells in simulation (finished/to be remelted): 216627
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 15000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 40072/11
+Number of active (solid-liquid interface) cells in simulation: 1778
+Number of solid cells in simulation (finished/to be remelted): 213739
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 16000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 41960/39
+Number of active (solid-liquid interface) cells in simulation: 2236
+Number of solid cells in simulation (finished/to be remelted): 211365
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 17000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43228/104
+Number of active (solid-liquid interface) cells in simulation: 2642
+Number of solid cells in simulation (finished/to be remelted): 209626
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 18000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43812/290
+Number of active (solid-liquid interface) cells in simulation: 2998
+Number of solid cells in simulation (finished/to be remelted): 208500
+Number of nucleation events during simulation of this layer: 0
+======================================================================================
+Current time step 19000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43853/449
+Number of active (solid-liquid interface) cells in simulation: 3242
+Number of solid cells in simulation (finished/to be remelted): 208056
+Number of nucleation events during simulation of this layer: 2
+======================================================================================
+Current time step 20000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43858/404
+Number of active (solid-liquid interface) cells in simulation: 3235
+Number of solid cells in simulation (finished/to be remelted): 208103
+Number of nucleation events during simulation of this layer: 3
+======================================================================================
+Current time step 21000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43885/415
+Number of active (solid-liquid interface) cells in simulation: 3235
+Number of solid cells in simulation (finished/to be remelted): 208065
+Number of nucleation events during simulation of this layer: 3
+======================================================================================
+Current time step 22000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43867/415
+Number of active (solid-liquid interface) cells in simulation: 3245
+Number of solid cells in simulation (finished/to be remelted): 208073
+Number of nucleation events during simulation of this layer: 6
+======================================================================================
+Current time step 23000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43845/406
+Number of active (solid-liquid interface) cells in simulation: 3234
+Number of solid cells in simulation (finished/to be remelted): 208115
+Number of nucleation events during simulation of this layer: 7
+======================================================================================
+Current time step 24000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43884/414
+Number of active (solid-liquid interface) cells in simulation: 3249
+Number of solid cells in simulation (finished/to be remelted): 208053
+Number of nucleation events during simulation of this layer: 8
+======================================================================================
+Current time step 25000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43866/421
+Number of active (solid-liquid interface) cells in simulation: 3244
+Number of solid cells in simulation (finished/to be remelted): 208069
+Number of nucleation events during simulation of this layer: 10
+======================================================================================
+Current time step 26000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43861/423
+Number of active (solid-liquid interface) cells in simulation: 3241
+Number of solid cells in simulation (finished/to be remelted): 208075
+Number of nucleation events during simulation of this layer: 10
+======================================================================================
+Current time step 27000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43827/413
+Number of active (solid-liquid interface) cells in simulation: 3246
+Number of solid cells in simulation (finished/to be remelted): 208114
+Number of nucleation events during simulation of this layer: 11
+======================================================================================
+Current time step 28000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43781/390
+Number of active (solid-liquid interface) cells in simulation: 3251
+Number of solid cells in simulation (finished/to be remelted): 208178
+Number of nucleation events during simulation of this layer: 11
+======================================================================================
+Current time step 29000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43807/395
+Number of active (solid-liquid interface) cells in simulation: 3253
+Number of solid cells in simulation (finished/to be remelted): 208145
+Number of nucleation events during simulation of this layer: 11
+======================================================================================
+Current time step 30000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43820/406
+Number of active (solid-liquid interface) cells in simulation: 3257
+Number of solid cells in simulation (finished/to be remelted): 208117
+Number of nucleation events during simulation of this layer: 11
+======================================================================================
+Current time step 31000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43856/396
+Number of active (solid-liquid interface) cells in simulation: 3260
+Number of solid cells in simulation (finished/to be remelted): 208088
+Number of nucleation events during simulation of this layer: 11
+======================================================================================
+Current time step 32000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43850/359
+Number of active (solid-liquid interface) cells in simulation: 3266
+Number of solid cells in simulation (finished/to be remelted): 208125
+Number of nucleation events during simulation of this layer: 14
+======================================================================================
+Current time step 33000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43824/356
+Number of active (solid-liquid interface) cells in simulation: 3245
+Number of solid cells in simulation (finished/to be remelted): 208175
+Number of nucleation events during simulation of this layer: 15
+======================================================================================
+Current time step 34000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43839/371
+Number of active (solid-liquid interface) cells in simulation: 3247
+Number of solid cells in simulation (finished/to be remelted): 208143
+Number of nucleation events during simulation of this layer: 17
+======================================================================================
+Current time step 35000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43865/394
+Number of active (solid-liquid interface) cells in simulation: 3240
+Number of solid cells in simulation (finished/to be remelted): 208101
+Number of nucleation events during simulation of this layer: 22
+======================================================================================
+Current time step 36000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43867/405
+Number of active (solid-liquid interface) cells in simulation: 3245
+Number of solid cells in simulation (finished/to be remelted): 208083
+Number of nucleation events during simulation of this layer: 22
+======================================================================================
+Current time step 37000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43877/395
+Number of active (solid-liquid interface) cells in simulation: 3265
+Number of solid cells in simulation (finished/to be remelted): 208063
+Number of nucleation events during simulation of this layer: 23
+======================================================================================
+Current time step 38000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43861/389
+Number of active (solid-liquid interface) cells in simulation: 3239
+Number of solid cells in simulation (finished/to be remelted): 208111
+Number of nucleation events during simulation of this layer: 25
+======================================================================================
+Current time step 39000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43845/388
+Number of active (solid-liquid interface) cells in simulation: 3242
+Number of solid cells in simulation (finished/to be remelted): 208125
+Number of nucleation events during simulation of this layer: 30
+======================================================================================
+Current time step 40000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 43444/400
+Number of active (solid-liquid interface) cells in simulation: 3242
+Number of solid cells in simulation (finished/to be remelted): 208514
+Number of nucleation events during simulation of this layer: 32
+======================================================================================
+Current time step 41000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 42475/394
+Number of active (solid-liquid interface) cells in simulation: 3241
+Number of solid cells in simulation (finished/to be remelted): 209490
+Number of nucleation events during simulation of this layer: 33
+======================================================================================
+Current time step 42000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 40854/405
+Number of active (solid-liquid interface) cells in simulation: 3243
+Number of solid cells in simulation (finished/to be remelted): 211098
+Number of nucleation events during simulation of this layer: 36
+======================================================================================
+Current time step 43000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 38645/447
+Number of active (solid-liquid interface) cells in simulation: 3250
+Number of solid cells in simulation (finished/to be remelted): 213258
+Number of nucleation events during simulation of this layer: 39
+======================================================================================
+Current time step 44000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 35881/468
+Number of active (solid-liquid interface) cells in simulation: 3254
+Number of solid cells in simulation (finished/to be remelted): 215997
+Number of nucleation events during simulation of this layer: 39
+======================================================================================
+Current time step 45000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 32667/426
+Number of active (solid-liquid interface) cells in simulation: 3272
+Number of solid cells in simulation (finished/to be remelted): 219235
+Number of nucleation events during simulation of this layer: 39
+======================================================================================
+Current time step 46000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 29105/404
+Number of active (solid-liquid interface) cells in simulation: 3263
+Number of solid cells in simulation (finished/to be remelted): 222828
+Number of nucleation events during simulation of this layer: 39
+======================================================================================
+Current time step 47000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 25378/392
+Number of active (solid-liquid interface) cells in simulation: 3264
+Number of solid cells in simulation (finished/to be remelted): 226566
+Number of nucleation events during simulation of this layer: 40
+======================================================================================
+Current time step 48000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 21531/366
+Number of active (solid-liquid interface) cells in simulation: 3216
+Number of solid cells in simulation (finished/to be remelted): 230487
+Number of nucleation events during simulation of this layer: 40
+======================================================================================
+Current time step 49000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 17705/373
+Number of active (solid-liquid interface) cells in simulation: 3117
+Number of solid cells in simulation (finished/to be remelted): 234405
+Number of nucleation events during simulation of this layer: 41
+======================================================================================
+Current time step 50000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 14060/392
+Number of active (solid-liquid interface) cells in simulation: 2925
+Number of solid cells in simulation (finished/to be remelted): 238223
+Number of nucleation events during simulation of this layer: 42
+======================================================================================
+Current time step 51000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 10645/393
+Number of active (solid-liquid interface) cells in simulation: 2621
+Number of solid cells in simulation (finished/to be remelted): 241941
+Number of nucleation events during simulation of this layer: 46
+======================================================================================
+Current time step 52000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 7593/387
+Number of active (solid-liquid interface) cells in simulation: 2148
+Number of solid cells in simulation (finished/to be remelted): 245472
+Number of nucleation events during simulation of this layer: 49
+======================================================================================
+Current time step 53000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 4965/365
+Number of active (solid-liquid interface) cells in simulation: 1671
+Number of solid cells in simulation (finished/to be remelted): 248599
+Number of nucleation events during simulation of this layer: 51
+======================================================================================
+Current time step 54000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 2785/368
+Number of active (solid-liquid interface) cells in simulation: 1215
+Number of solid cells in simulation (finished/to be remelted): 251232
+Number of nucleation events during simulation of this layer: 51
+======================================================================================
+Current time step 55000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 1172/324
+Number of active (solid-liquid interface) cells in simulation: 781
+Number of solid cells in simulation (finished/to be remelted): 253323
+Number of nucleation events during simulation of this layer: 51
+======================================================================================
+Current time step 56000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 231/197
+Number of active (solid-liquid interface) cells in simulation: 382
+Number of solid cells in simulation (finished/to be remelted): 254790
+Number of nucleation events during simulation of this layer: 53
+======================================================================================
+Current time step 57000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 0/11
+Number of active (solid-liquid interface) cells in simulation: 49
+Number of solid cells in simulation (finished/to be remelted): 255540
+Number of nucleation events during simulation of this layer: 54
+======================================================================================
+Current time step 58000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 0/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 255600
+Number of nucleation events during simulation of this layer: 54
+======================================================================================
+Time for final layer was 40.5927 s
+Layer 0 finished solidification
+Printing data structures for all layers of the simulation to file ./caseA_repo.vtk
+Printing file of grain misorientations ./caseA_repo_Misorientations.vtk
+The fraction of the solidified material consisting of nucleated grains is 0.00160526
+Printing ExaCA log file
+===================================================================================
+Having run with = 1 processors
+Output written at cycle = 58000
+Total time = 41.9398
+Time spent initializing data = 1.14866 s
+Time spent performing CA calculations = 40.5927 s
+Time spent collecting and printing output data = 0.198399 s
+Max/min rank time initializing data = 1.14866 / 1.14866 s
+Max/min rank time in CA nucleation = 0.0731452 / 0.0731452 s
+Max/min rank time in CA melting and reactivation of cells = 8.03328 / 8.03328 s
+Max/min rank time in CA steering vector creation = 15.7219 / 15.7219 s
+Max/min rank time in CA cell capture = 16.6614 / 16.6614 s
+Max/min rank time in CA cell communication = 0 / 0 s
+Max/min rank time exporting data = 0.198399 / 0.198399 s
+===================================================================================

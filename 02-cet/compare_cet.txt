@@ -1,0 +1,31 @@
+
+N0 = 1e+15 m^-3 (Density 1000),  V = 0.2 m/s,  tip dT = 34.75 K,  nucleation dT = 5.0 K
+   G (K/m)    R (K/s)  seeds  ExaCA equiaxed   theory  nucleated*
+     5e+05      1e+05      3  0.985 +/-0.002    1.000       1.000
+     1e+06      2e+05      3  0.954 +/-0.004    1.000       1.000
+     2e+06      4e+05      3  0.755 +/-0.007    0.709       1.000
+     4e+06      8e+05      3  0.124 +/-0.007    0.143       0.795
+     8e+06    1.6e+06      3  0.006 +/-0.001    0.019       0.377
+   1.6e+07    3.2e+06      3  0.001 +/-0.000    0.002       0.150
+  * nucleated = every grain that started from a nucleus, including those that
+    later grew as columns; shown for information, not compared with theory.
+phi = 0.5 crossing:  ExaCA 2.65e+06 K/m   theory 2.43e+06 K/m   ratio 1.09
+
+N0 = 1.25e+14 m^-3 (Density 125),  V = 0.2 m/s,  tip dT = 34.75 K,  nucleation dT = 5.0 K
+   G (K/m)    R (K/s)  seeds  ExaCA equiaxed   theory  nucleated*
+   2.5e+05      5e+04      1           0.975    1.000       1.000
+     5e+05      1e+05      1           0.957    1.000       1.000
+     1e+06      2e+05      1           0.770    0.709       1.000
+     2e+06      4e+05      1           0.174    0.143       0.601
+     4e+06      8e+05      1           0.013    0.019       0.178
+     8e+06    1.6e+06      1           0.001    0.002       0.082
+  * nucleated = every grain that started from a nucleus, including those that
+    later grew as columns; shown for information, not compared with theory.
+phi = 0.5 crossing:  ExaCA 1.37e+06 K/m   theory 1.21e+06 K/m   ratio 1.13
+
+----------------------------------------------------------------------
+TEST A (location): ExaCA transition within a factor 2 of Hunt/Gaumann -> PASS
+TEST B (scaling): theory says the transition G scales as N0^(1/3) -> expected shift x2.00, ExaCA shift x1.93  PASS
+  (Test B does not depend on the Hunt prefactor, so it is the sharper test.)
+----------------------------------------------------------------------
+plot written: cet_comparison.png

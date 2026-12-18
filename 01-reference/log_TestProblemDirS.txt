@@ -1,0 +1,118 @@
+ExaCA version: 2.2.0-dev 
+ExaCA commit:  143c9b697f4a3649d49cca5d6d61110a36696699
+Kokkos version: 5.2.99
+Host Parallel Execution Space:
+  KOKKOS_ENABLE_OPENMP: yes
+
+OpenMP Runtime Configuration:
+Kokkos::OpenMP thread_pool_topology[ 1 x 12 x 1 ]
+Number of MPI ranks = 1
+Opened "/home/fahim350/exaca-install/share/ExaCA/Inconel625.json"
+Parsing material file using json input format
+Successfully parsed material input file
+Opened "/home/fahim350/exaca-install/share/ExaCA/GrainOrientationVectors.csv"
+Successfully parsed data printing options from input file
+Material simulated is /home/fahim350/exaca-install/share/ExaCA/Inconel625.json
+CA cell size is 1 microns
+Nucleation density is 1e+13 per m^3
+Mean nucleation undercooling is 5 K, standard deviation of distribution is 0.5K
+CA Simulation using a unidirectional, fixed thermal gradient of 500000 K/m and a cooling rate of 300000 K/s
+The time step is 0.0666667 microseconds
+The fraction of CA cells at the bottom surface that are active is 0.08
+Domain size: 200 by 200 by 200
+X Limits of domain: 0 and 0.000199
+Y Limits of domain: 0 and 0.000199
+Z Limits of domain: 0 and 0.000199
+================================================================
+Rank 0 spans Y = 0 through 199
+Layer 0's active domain is from Z = 0 through 199 (200) cells
+Mesh initialized: initial domain size is 200 out of 200 total cells in the Z direction
+Temperature field initialized for unidirectional solidification with G = 500000 K/m, initial undercooling at Z = 0 of 0 K below the liquidus
+Done with temperature field initialization
+Done with orientation initialization 
+Number of substrate active cells across all ranks: 3200
+Grain struct initialized
+Done with interface initialization
+Range of Grain IDs from which layer 0 nucleation events were selected: -1 through -79
+Number of potential nucleation events in layer 0 : 79
+Nuclei initialized
+Data initialized: Time spent: 3.01012 s
+Printing data structures for current layer of the simulation to file ./TestProblemDirS_layer0_0.vtk
+Printing file of grain misorientations ./TestProblemDirS_layer0_Misorientations_0.vtk
+Current time step 1000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 6360000/1603434
+Number of active (solid-liquid interface) cells in simulation: 35884
+Number of solid cells in simulation (finished/to be remelted): 682
+Number of nucleation events during simulation of this layer: 13
+======================================================================================
+Current time step 2000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 4760000/2858334
+Number of active (solid-liquid interface) cells in simulation: 72742
+Number of solid cells in simulation (finished/to be remelted): 308924
+Number of nucleation events during simulation of this layer: 25
+======================================================================================
+Current time step 3000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 3160000/3766458
+Number of active (solid-liquid interface) cells in simulation: 91497
+Number of solid cells in simulation (finished/to be remelted): 982045
+Number of nucleation events during simulation of this layer: 39
+======================================================================================
+Current time step 4000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 1560000/4275549
+Number of active (solid-liquid interface) cells in simulation: 105098
+Number of solid cells in simulation (finished/to be remelted): 2059353
+Number of nucleation events during simulation of this layer: 60
+======================================================================================
+Current time step 5000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 0/4369123
+Number of active (solid-liquid interface) cells in simulation: 129968
+Number of solid cells in simulation (finished/to be remelted): 3500909
+Number of nucleation events during simulation of this layer: 76
+======================================================================================
+Printing data structures for current layer of the simulation to file ./TestProblemDirS_layer0_1.vtk
+Printing file of grain misorientations ./TestProblemDirS_layer0_Misorientations_1.vtk
+Current time step 6000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 0/2776146
+Number of active (solid-liquid interface) cells in simulation: 121149
+Number of solid cells in simulation (finished/to be remelted): 5102705
+Number of nucleation events during simulation of this layer: 79
+======================================================================================
+Current time step 7000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 0/1248104
+Number of active (solid-liquid interface) cells in simulation: 116923
+Number of solid cells in simulation (finished/to be remelted): 6634973
+Number of nucleation events during simulation of this layer: 79
+======================================================================================
+Current time step 8000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 0/110536
+Number of active (solid-liquid interface) cells in simulation: 33084
+Number of solid cells in simulation (finished/to be remelted): 7856380
+Number of nucleation events during simulation of this layer: 79
+======================================================================================
+Current time step 9000 on layer number 0
+Number of liquid cells in simulation (superheated/undercooled): 0/0
+Number of active (solid-liquid interface) cells in simulation: 0
+Number of solid cells in simulation (finished/to be remelted): 8000000
+Number of nucleation events during simulation of this layer: 79
+======================================================================================
+Time for final layer was 90.0021 s
+Layer 0 finished solidification
+Printing data structures for all layers of the simulation to file ./TestProblemDirS.vtk
+Printing file of grain misorientations ./TestProblemDirS_Misorientations.vtk
+The fraction of the solidified material consisting of nucleated grains is 0.683863
+Printing ExaCA log file
+===================================================================================
+Having run with = 1 processors
+Output written at cycle = 9000
+Total time = 96.8992
+Time spent initializing data = 3.01012 s
+Time spent performing CA calculations = 90.0023 s
+Time spent collecting and printing output data = 3.88683 s
+Max/min rank time initializing data = 3.01012 / 3.01012 s
+Max/min rank time in CA nucleation = 0.0510539 / 0.0510539 s
+Max/min rank time in CA melting and reactivation of cells = 0 / 0 s
+Max/min rank time in CA steering vector creation = 40.9993 / 40.9993 s
+Max/min rank time in CA cell capture = 46.4696 / 46.4696 s
+Max/min rank time in CA cell communication = 0 / 0 s
+Max/min rank time exporting data = 3.88683 / 3.88683 s
+===================================================================================

@@ -1,0 +1,53 @@
+25 ExaCA YZ sections, every 10 um between 30% and 80% of the track
+
+EXACA (mean, [5% .. 95%] over sections)
+  pool area in the section (um2)                      3324   [3324 .. 3324]
+  grains counted                                        34   [29 .. 38]
+  grains per 1000 um2 of pool                        10.30   [8.79 .. 11.37]
+  mean grain area (um2)                               87.5   [78.1 .. 101.9]
+  median aspect ratio                                 2.46   [2.12 .. 2.75]
+  median tilt of long axis from vertical (deg)        50.4   [42.3 .. 56.9]
+  equiaxed area fraction (aspect < 2)                0.286   [0.173 .. 0.406]
+  area in grains rooted below, same section          0.506   [0.423 .. 0.588]
+  MRD peak                                            2.47   [1.64 .. 4.02]
+  MRD peak angle (deg)                                24.8   [2.0 .. 52.0]
+  (melted area grown epitaxially from the baseplate anywhere, from the misorientation file: 0.965)
+
+EBSD (NIST Case B)
+  pool area in the section (um2)                      3540
+  grains counted                                        40
+  grains per 1000 um2 of pool                        11.30
+  mean grain area (um2)                               77.3
+  median aspect ratio                                 2.94
+  median tilt of long axis from vertical (deg)        36.2
+  equiaxed area fraction (aspect < 2)                0.210
+  area in grains rooted below, same section          0.485
+  MRD peak                                            1.42
+  MRD peak angle (deg)                                22.0
+
+MRD by angle bin            ExaCA mean [5..95%]      EBSD
+    2.0 deg               0.80 [0.00 .. 3.06]      0.32  
+    7.0 deg               1.17 [0.05 .. 2.80]      0.11  
+   12.0 deg               0.78 [0.00 .. 1.93]      1.26  
+   17.0 deg               1.15 [0.32 .. 1.92]      0.48  
+   22.0 deg               0.77 [0.21 .. 1.77]      1.42  
+   27.0 deg               0.94 [0.22 .. 2.03]      1.38  
+   32.0 deg               1.17 [0.52 .. 2.06]      0.92  
+   37.0 deg               1.01 [0.51 .. 1.71]      1.23  
+   42.0 deg               1.08 [0.62 .. 1.77]      0.95  
+   47.0 deg               0.91 [0.39 .. 1.54]      0.85  
+   52.0 deg               0.91 [0.00 .. 2.17]      0.15  
+   55.0 deg               0.00 [0.00 .. 0.00]      0.00  
+
+TESTS (decided before looking: the measurement is one section, so it is judged
+against the scatter of single ExaCA sections, not against the ExaCA mean)
+  grain number density         EBSD    11.30 in ExaCA [8.79, 11.37]  PASS
+  mean grain area              EBSD    77.27 in ExaCA [78.14, 101.94]  FAIL
+  median aspect ratio          EBSD     2.94 in ExaCA [2.12, 2.75]  FAIL
+  median tilt                  EBSD    36.23 in ExaCA [42.32, 56.91]  FAIL
+  equiaxed area fraction       EBSD     0.21 in ExaCA [0.17, 0.41]  PASS
+  area rooted below            EBSD     0.49 in ExaCA [0.42, 0.59]  PASS
+  MRD bins inside the scatter  12/12  (need >= 80%)  PASS
+  (for information: MRD peak EBSD 1.42 at 22 deg, ExaCA sections 2.47 at 25 deg on average -- a single section's peak moves by several bins with small changes, so it is not used as a test)
+VERDICT: CHECK  (4/7 tests)
+plot written: caseB_c0.625_mrd.png

@@ -1,0 +1,54 @@
+### Stage 3b (Case A, Kanak et al.) in /home/fahim350/exaca-validation/03-ambench/caseA
+--- 1. calibrate the heat source
+  trying beam radius   75.5 um -> absorptivity 0.389, depth 45.0 um
+  trying beam radius  112.8 um -> absorptivity 0.346, depth 28.0 um
+  trying beam radius   94.1 um -> absorptivity 0.350, depth 35.0 um
+  trying beam radius   84.8 um -> absorptivity 0.366, depth 40.0 um
+  trying beam radius   80.2 um -> absorptivity 0.374, depth 42.0 um
+model eagar-tsai, P = 137.9 W, V = 0.4 m/s, absorptivity 0.3735, beam radius 80.2 um, alpha 4.947e-06 m2/s, liquidus 1623.0 K
+  melt pool width      148.0 um
+  melt pool depth       42.0 um
+  melt pool length     235.3 um   (surface centre line)
+  cooling rate at liquidus, centre line tail   2.731e+06 K/s
+  width error +0.0%, depth error +0.0%
+CALIBRATED absorptivity 0.37352 beam_radius_um 80.156
+--- 2. temperature history on the 1.25 um grid
+computing T on 63 x 37 cross-section points x 225 positions along the track ...
+model eagar-tsai, P = 137.9 W, V = 0.4 m/s, absorptivity 0.3735, beam radius 80.2 um, alpha 4.947e-06 m2/s, liquidus 1623.0 K
+  melt pool width      148.0 um
+  melt pool depth       42.0 um
+  melt pool length     235.3 um   (surface centre line)
+  cooling rate at liquidus, centre line tail   2.731e+06 K/s
+wrote Acer.catemp: 1,194,800 records (400 x-positions x 2987 melted cells per cross-section, cell 1.25 um)
+  ExaCA domain 400 x 119 x 35 cells; last liquidus crossing at 1.839 ms
+DOMAIN_YREGION_M -8.875000e-05 8.875000e-05
+DOMAIN_ZBOTTOM_M -5.750000e-05
+SUGGESTED_TIMESTEP_US 0.03264
+  cooling rate at liquidus: min 2.54e+05, median 2.63e+06, max 3.06e+06 K/s
+--- 3. ExaCA (time step 0.03264 us)
+  [Acer] done in 169 s
+  Domain size: 400 by 143 by 47
+  The fraction of the solidified material consisting of nucleated grains is 0.0261876
+--- 4. misorientation distribution
+1194800 melted cells (whole melted volume)
+ angle (deg)     MRD
+         2.0    0.60
+         7.0    0.92
+        12.0    0.92
+        17.0    0.97
+        22.0    0.90
+        27.0    0.96
+        32.0    1.05
+        37.0    1.02
+        42.0    0.96
+        47.0    1.22
+        52.0    0.97
+        55.0    0.00
+peak: 1.22 MRD at 47.0 deg   (Kanak et al.: model 2.40 at 42.5, experiment 2.38 at 45.5)
+plot written: Acer_mrd.png
+Saved: /home/fahim350/exaca-validation/03-ambench/caseA/compare_mrd.txt and /home/fahim350/exaca-validation/03-ambench/caseA/Acer_mrd.png
+--- 5. grain-boundary misorientation distribution, as plotted in Kanak et al. Fig. 3f
+peak, /uniform: 2.19 at 43.8 deg   (Kanak et al. Fig. 3f: model 2.40 at 42.5, 'experiment' 2.38 at 45.5)
+random texture alone gives 2.36 at 46.2 deg on the same scale
+plot written: Acer_gbmd.png
+Saved: /home/fahim350/exaca-validation/03-ambench/caseA/compare_gbmd.txt and /home/fahim350/exaca-validation/03-ambench/caseA/Acer_gbmd.png

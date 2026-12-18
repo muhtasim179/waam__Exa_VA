@@ -1,0 +1,26 @@
+Performing analysis of dt1us.vtk , using the log file dt1us.json and the options specified in AnalyzeSlab.json
+Parsed log file
+Data field GrainID read
+Data field LayerID read
+Parsed ExaCA grain structure
+Opened "/home/fahim350/exaca-install/share/ExaCA/GrainOrientationEulerAnglesBungeZXZ.csv"
+Opened "/home/fahim350/exaca-install/share/ExaCA/GrainOrientationRGB_IPF-Z.csv"
+Reading /home/fahim350/exaca-install/share/ExaCA/GrainOrientationEulerAnglesBungeZXZ.csv and /home/fahim350/exaca-install/share/ExaCA/GrainOrientationRGB_IPF-Z.csv
+Done with orientation initialization 
+Parsed orientation files
+There are 1 regions to analyze
+Parsing data for region MeltedVolume
+Read analysis options
+Loaded analysis options for region MeltedVolume
+Stats for volume 
+The representative volume specified is bounded by X = [0.014113,0.015888], Y = [-0.000888,0.000888], and Z = [-0.000938,0.000437] m
+The representative volume specified is bounded by cells spanning X = [4,75], Y = [4,75], and Z = [22,77]
+-- The representative region consists of 290304 cells
+-- The number of cells in the region that did not undergo melting is 0
+-- Considering only the portion of the region to undergo melting/solidification, the volume fraction of the region consisting of nucleated grains is 0.356661
+-- The volume fraction of the region consisting of nucleated grains is 0.356661
+-- Average misorientation (weighted by size) for grains relative to the X direction (in degrees): 21.591675
+-- Average misorientation (weighted by size) for grains relative to the Y direction (in degrees): 21.877056
+-- Average misorientation (weighted by size) for grains relative to the Z direction (in degrees): 20.271383
+-- There are 4678 grains in this volume , and the mean grain volume is 969645.125000 cubic microns
+Finished analysis for region MeltedVolume
