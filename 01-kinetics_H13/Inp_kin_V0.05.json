@@ -1,0 +1,14 @@
+{
+   "SimulationType": "Directional",
+   "MaterialFileName": "/home/fahim350/exaca-validation/kit/materials/H13.json",
+   "GrainOrientationFile": "GrainOrientationVectors.csv",
+   "RandomSeed": 0,
+   "Domain": {"CellSize": 1, "TimeStep": 0.4, "Nx": 60, "Ny": 60, "Nz": 400},
+   "Nucleation": {"Density": 0, "MeanUndercooling": 5, "StDev": 0.5},
+   "TemperatureData": {"G": 500000, "R": 25000},
+   "Substrate": {"SurfaceSiteFraction": 0.08},
+   "Printing": {"PathToOutput": "./", "OutputFile": "kin_V0.05", "PrintBinary": false,
+                "PrintExaConstitSize": 0, "PrintFrontUndercooling": true,
+                "Interlayer": {"Fields": ["GrainID", "LayerID", "GrainMisorientation",
+                                          "UndercoolingCurrent", "UndercoolingSolidificationStart"]}}
+}

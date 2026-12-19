@@ -1,0 +1,51 @@
+{
+   "ExaCAVersion": "2.2.0-dev", 
+   "ExaCACommitHash": "143c9b697f4a3649d49cca5d6d61110a36696699", 
+   "KokkosVersion": "5.2.99", 
+   "InputFile": "Inp_kin_V0.0117.json", 
+   "TimeStepOfOutput": 22000,
+   "SimulationType": "Directional",
+   "MaterialFileName": "/home/fahim350/exaca-validation/kit/materials/H13.json",
+   "PhaseName": "default",
+   "GrainOrientationFile": "/home/fahim350/exaca-install/share/ExaCA/GrainOrientationVectors.csv",
+   "Domain": {
+      "Nx": 60,
+      "Ny": 60,
+      "Nz": 400,
+      "CellSize": 1e-06,
+      "TimeStep": 1.7094e-06,
+      "XBounds": [0,5.9e-05],
+      "YBounds": [0,5.9e-05],
+      "ZBounds": [0,0.000399]
+   },
+   "Nucleation": {
+      "Density": 0,
+      "MeanUndercooling": 5,
+      "StDevUndercooling": 0.5,
+      "VolFractionNucleated": 0
+   },
+   "TemperatureData": {
+      "G": 500000,
+      "R": 5850
+   },
+   "Substrate": {
+       "SurfaceSiteFraction": 0.08
+   },
+   "NumberMPIRanks": 1,
+   "Decomposition": {
+       "SubdomainYSize": [60],
+       "SubdomainYOffset": [0]
+   },
+   "Timing": {
+       "Runtime": 49.6667,
+       "InitRunOutputBreakdown": [0.498228,46.5431,2.62543],
+       "MaxMinInitTime": [0.498228,0.498228],
+       "MaxMinNucleationTime": [0.0372665,0.0372665],
+       "MaxMinMeltingActivationTime": [0,0],
+       "MaxMinSteeringVectorCreationTime": [23.8782,23.8782],
+       "MaxMinCellCaptureTime": [22.5679,22.5679],
+       "MaxMinGhostExchangeTime": [0,0],
+       "MaxMinOutputTime": [2.62543,2.62543]
+   }
+
+}

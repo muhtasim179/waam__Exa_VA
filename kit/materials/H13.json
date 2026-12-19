@@ -1,0 +1,10 @@
+{
+   "function": "cubic",
+   "coefficients": {
+      "A": 1.02905e-05,
+      "B": 6.44005e-06,
+      "C": 2.45769e-06,
+      "D": 0
+   },
+   "freezing_range": 140
+}

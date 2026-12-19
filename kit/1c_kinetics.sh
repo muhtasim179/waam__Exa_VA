@@ -4,17 +4,21 @@
 # front speeds. In steady state the leading dendrite tip must sit at exactly the
 # undercooling where the IRF gives that speed -- an answer you can compute by hand.
 # Usage:  bash 1c_kinetics.sh      (~5 min)
+#         MATERIAL=$PWD/materials/H13.json SPEEDS="0.005 0.0117 0.05" TAG=H13 bash 1c_kinetics.sh
 set -euo pipefail
 source "$(dirname "$0")/common.sh"
 check_binary
-D=$VAL/01-kinetics; mkdir -p "$D"; cd "$D"
+MATERIAL=${MATERIAL:-Inconel625.json}
+SPEEDS=${SPEEDS:-"0.06 0.2 0.6"}
+TAG=${TAG:-}
+D=$VAL/01-kinetics${TAG:+_$TAG}; mkdir -p "$D"; cd "$D"
 echo "### Stage 1c in $D"
 
 G=500000                     # K/m, same as LLNL's example
 NX=${NX:-60}; NZ=${NZ:-400}  # 60 x 60 x 400 um at 1 um cells
 
 RUNS=()
-for V in 0.06 0.2 0.6; do    # front speed R/G in m/s
+for V in $SPEEDS; do    # front speed R/G in m/s
   R=$(python3 -c "print(round($G*$V))")
   DT=$(python3 -c "print(round(0.02/$V, 6))")   # front moves 0.02 cells per step
   N=kin_V$V
@@ -23,7 +27,7 @@ for V in 0.06 0.2 0.6; do    # front speed R/G in m/s
   cat > "Inp_$N.json" <<EOF
 {
    "SimulationType": "Directional",
-   "MaterialFileName": "Inconel625.json",
+   "MaterialFileName": "$MATERIAL",
    "GrainOrientationFile": "GrainOrientationVectors.csv",
    "RandomSeed": 0,
    "Domain": {"CellSize": 1, "TimeStep": $DT, "Nx": $NX, "Ny": $NX, "Nz": $NZ},
@@ -42,5 +46,5 @@ EOF
 done
 
 echo
-$PY kinetics --runs "${RUNS[@]}" | tee compare_kinetics.txt
+$PY kinetics --material "$MATERIAL" --runs "${RUNS[@]}" | tee compare_kinetics.txt
 echo "Saved: $D/compare_kinetics.txt"
